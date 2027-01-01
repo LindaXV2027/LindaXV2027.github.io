@@ -99,6 +99,88 @@ section{border-bottom:1px solid #ffffff20}
  .motion-ready .hero-title>.hero-art.revealed{transform:none;filter:none}
  .motion-ready .hero-title>.tag{--reveal-delay:1550ms}
 }
+/* Individual chapters with deliberately different compositions. */
+main{max-width:740px}
+main>section:not(.hero){position:relative;display:flex;flex-direction:column;justify-content:center;min-height: min(76svh,700px);padding:clamp(72px,12vh,110px) clamp(27px,7vw,72px);overflow:hidden}
+main>section:not(.hero)>.caps{font-size:.76rem;letter-spacing:.25em;margin-bottom:12px}
+main>section:not(.hero)::before{position:absolute;top:24px;right:clamp(27px,7vw,72px);color:#a7a7a7;font-size:.72rem;letter-spacing:.22em;font-family:Jost,sans-serif}
+.date::before{content:"01 / THE DATE"}
+.count::before{content:"02 / THE COUNTDOWN"}
+.venue::before{content:"03 / THE PLACE"}
+.dress::before{content:"04 / THE LOOK"}
+.rsvp::before{content:"05 / RSVP"}
+.date{text-align:center;background:#080808}
+.date h2{font-size:clamp(5.5rem,26vw,10rem);line-height:.96;margin:24px 0 10px}
+.date .month{border-block:1px solid #ffffff44;padding:13px 0;margin:6px auto 0;width:100%;max-width:410px}
+.date .info{margin:28px 0 35px}
+.date .button{align-self:center}
+.count{background:#101010;text-align:left}
+.count h2{max-width:460px;margin:10px 0 28px}
+.counter{max-width:520px;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0 25px}
+.counter>div{text-align:center;min-height:115px;padding:20px;border:1px solid #ffffff55;display:flex;flex-direction:column;justify-content:center}
+.counter strong{font-size:clamp(2.7rem,11vw,4.7rem);line-height:.9}
+.counter span{letter-spacing:.18em;margin-top:12px}
+.count .small{max-width:390px}
+.venue{background:#080808}
+.venue h2{font-size:clamp(3rem,12vw,4.7rem);max-width:420px}
+.venue .line{height:1px;margin:29px 0 10px;background:#ffffff55}
+.route-video,.map-button,.venue .pending{max-width:100%;width:100%;margin-left:0;margin-right:0}
+.route-video{margin-top:30px}
+.venue .pending{margin-top:17px}
+.dress{background:#121212}
+.dress h2{font-size:clamp(3.2rem,14vw,5.25rem);max-width:400px;letter-spacing:-.06em;line-height:.94;margin-bottom:32px}
+.dress-guidance{margin:33px 0 18px;font-size:1.04rem;line-height:1.55;border:1px solid #ffffff50;padding:20px}
+.dress-aside{margin-top:5px!important}
+.pool-note{padding:10px 0 10px 20px;margin-top:38px;border-left:1px solid white}
+.rsvp{text-align:center;background:#080808;align-items:center}
+.rsvp h2{font-size:clamp(3rem,12vw,4.8rem);line-height:1.02;max-width:500px;margin:18px 0 22px}
+.rsvp .button{max-width:420px}
+.rsvp .pending{max-width:360px}
+.button{background:transparent;color:#fff;border:1px solid #ffffffb0;text-transform:uppercase;letter-spacing:.13em;font-size:.82rem;padding:17px 26px}
+.button:hover{background:#fff;color:#080808}
+.rsvp .button[disabled]{background:#141414;color:#b9b9b9;border-color:#555}
+.footer{padding:56px 27px 78px;border-top:1px solid #ffffff30}
+@media(min-width:650px){.counter{grid-template-columns:repeat(4,minmax(0,1fr))}.counter>div{padding:16px 3px;min-height:105px}.counter strong{font-size:3rem}.date h2{font-size:9rem}}
+@media(prefers-reduced-motion:no-preference){
+ .motion-ready .date h2.reveal{transform:translateY(25px) scale(.96)}
+ .motion-ready .date h2.reveal.revealed{transform:none}
+ .motion-ready .counter.reveal{transform:translateY(36px)}
+ .motion-ready .counter.reveal.revealed{transform:none}
+ .motion-ready .route-video.reveal{transform:translateY(18px) scale(.96)}
+ .motion-ready .route-video.reveal.revealed{transform:none}
+ .motion-ready .dress-guidance.reveal{transform:translateX(-22px)}
+ .motion-ready .dress-guidance.reveal.revealed{transform:none}
+}
+/* Nocturnal equestrian accents: black remains the canvas. */
+:root{--electric:#457cff;--night-blue:#07152f}
+.hero{background:radial-gradient(ellipse at 68% 53%,#101f3f 0%,#05070d 39%,#050505 76%)}
+.hero-top,.hero-bottom{border-color:#3e63b14f}
+.hero-art .roman{color:#fff;text-shadow:0 3px 22px #1938aa8a}
+.dot{background:#6190ff;box-shadow:0 0 15px #4077ff}
+.marquee{background:linear-gradient(100deg,#050505,#0a1a39 45%,#050505);border-block:1px solid #264a8a}
+main>section:not(.hero){border-bottom:1px solid transparent;border-image:linear-gradient(90deg,transparent 0%,#163569 32%,#4678f0 50%,#163569 68%,transparent 100%) 1}
+main>section:not(.hero)::before{color:#8cafff}
+.date .month{border-color:#345d9d}
+.count{background:radial-gradient(ellipse at 95% 15%,#0a1b40 0%,#090c12 50%,#080808 90%)}
+.counter>div{background:linear-gradient(145deg,#10264b55,#08080800);border-color:#365990}
+.counter strong{color:#fff;text-shadow:0 0 22px #2359bc75}
+.venue .line{background:linear-gradient(90deg,#4680ff,transparent)}
+.venue .map-button{border-color:#6089dc}
+.dress{background:radial-gradient(ellipse at 8% 30%,#101b38 0%,#080808 53%)}
+.dress-guidance{border-color:#315394;background:#0b152d70}
+.pool-note{border-color:#4b7df8}
+.rsvp{background:radial-gradient(ellipse at 50% 70%,#102040 0%,#080808 53%)}
+.rsvp .button[disabled]{border-color:#395a93}
+.ride-break{display:flex;align-items:center;justify-content:center;overflow:hidden;height:124px;position:relative;background:linear-gradient(90deg,#080808,#06132c 52%,#080808);isolation:isolate}
+.ride-break::before{content:"";position:absolute;left:8%;right:8%;bottom:26%;height:1px;background:linear-gradient(90deg,transparent,#3b6bcaaa,transparent)}
+.ride-break svg{width:142px;height:95px;overflow:visible;filter:drop-shadow(0 0 12px #3975fa7d)}
+.ride-break .trail{fill:none;stroke:#4b7dff;stroke-width:1.6;stroke-linecap:round;opacity:.75}
+.ride-break .horse{fill:#b5caff}
+@keyframes gallop-cross{0%{opacity:0;transform:translateX(-150px) translateY(3px)}25%{opacity:1}50%{transform:translateX(0) translateY(-4px)}100%{opacity:1;transform:translateX(30px) translateY(0)}}
+@media(prefers-reduced-motion:no-preference){
+ .motion-ready .ride-break.reveal{transform:none}
+ .motion-ready .ride-break.revealed svg{animation:gallop-cross 1.45s cubic-bezier(.16,.76,.25,1) both}
+}
 </style><!-- Font license: Jost
 Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
 
@@ -205,6 +287,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <div class="marquee">SAVE THE DATE &nbsp;·&nbsp; 26 FEB 2027</div>
 <section class="date" id="fecha"><p class="caps">Reservá la fecha</p><h2>26.02</h2><p class="month">Viernes, febrero 2027</p><p class="info">Quiero compartir mis quince con vos.<br>19:00 hs · Campo La Isabel.</p><a class="button" download="Linda-XV.ics" href="linda-xv.ics">Agendar la fecha</a></section>
 <section class="count"><p class="caps">Cuenta regresiva</p><h2>Cada vez falta menos.</h2><div class="counter" aria-label="Tiempo restante"><div><strong id="d">--</strong><span>Días</span></div><div><strong id="h">--</strong><span>Horas</span></div><div><strong id="m">--</strong><span>Min.</span></div><div><strong id="s">--</strong><span>Seg.</span></div></div><p class="small">Hasta el comienzo de la fiesta, 19:00 hs de Argentina.</p></section>
+<div class="ride-break" aria-hidden="true"><svg viewBox="0 0 180 120"><g class="trail"><path d="M7 68H43 M13 76H31 M20 87H50"/></g><g class="horse"><path d="M51 36 C37 32 26 39 15 54 C28 44 38 44 45 47 C36 51 24 61 19 70 C29 65 40 56 52 54 C54 63 64 69 75 68 L84 75 L70 86 L51 89 L49 95 L74 93 L96 78 L103 67 C114 66 124 59 130 50 L143 60 L161 64 L165 60 L149 53 L140 35 L142 28 L151 34 L164 34 L169 29 L155 22 L153 13 L146 21 L137 14 L135 25 C126 29 120 38 113 41 C100 35 82 32 68 35 Z"/><path d="M66 64 L58 74 L32 80 L25 87 L34 86 L66 81 L84 70 Z M108 65 L116 78 L146 93 L149 100 L156 99 L153 89 L129 70 L126 55 Z"/></g></svg></div>
 <section class="venue"><p class="caps">El lugar</p><h2>Campo La Isabel.</h2><p>Baradero · Una fiesta al aire libre.</p><div class="line"></div><p class="details"><strong>Cómo llegar:</strong> viniendo desde Baradero por Av. San Martín, doblá a la izquierda en la segunda calle después del semáforo de Granix y seguí aproximadamente 2,5 km.</p><video class="route-video" controls playsinline preload="metadata" poster="mapa-la-isabel.png" aria-label="Video con el mapa de acceso a Campo La Isabel"><source src="como-llegar.mp4" type="video/mp4">Tu navegador no puede reproducir el video.</video><a class="button map-button" href="mapa-la-isabel.png" target="_blank" rel="noopener">Ver mapa de acceso</a><p class="pending">Usá este recorrido: el pin de Google Maps no indica el acceso correcto.</p></section>
 <section class="dress"><p class="caps">Dress code</p><h2>Elegante sport.</h2><p>Vení con tu estilo, con calzado cómodo para disfrutar del campo.</p><p class="dress-guidance">Para que el look de Linda sea único, te pedimos que vengas <strong>sin pantalón y sin prendas azules.</strong></p><p class="dress-aside">El azul es un detalle reservado para ella.</p><div class="pool-note"><span class="caps">Pool party</span><h3>No te olvides de traer<br>malla y toalla.</h3><p>¡Nos espera la pileta!</p></div></section>
 <section class="rsvp"><p class="caps">Confirmá tu asistencia</p><h2>¿Venís a celebrar conmigo?</h2><p>Me encantaría que estés ahí.</p><button class="button" disabled>Confirmar asistencia</button><p class="pending">El formulario de confirmación se habilitará en la versión final.</p></section>
@@ -214,7 +297,7 @@ const target=new Date('2027-02-26T19:00:00-03:00').getTime();
 function tick(){let t=Math.max(0,Math.floor((target-Date.now())/1000));const vals=[Math.floor(t/86400),Math.floor(t%86400/3600),Math.floor(t%3600/60),t%60];['d','h','m','s'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));}tick();setInterval(tick,1000);
 // Use viewport-based reveal rather than a fixed timed slideshow.
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
- const elements = document.querySelectorAll('.hero-title > *, .hero-top, .hero-bottom, .marquee, main > section:not(.hero) > *, .footer > *');
+ const elements = document.querySelectorAll('.hero-title > *, .hero-top, .hero-bottom, .marquee, .ride-break, main > section:not(.hero) > *, .footer > *');
  const reveal = el => { el.classList.add('revealed'); observer.unobserve(el); };
  const observer = new IntersectionObserver(entries => {
   for (const entry of entries) if (entry.isIntersecting) reveal(entry.target);
