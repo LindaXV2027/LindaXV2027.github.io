@@ -193,6 +193,44 @@ main>section:not(.hero)::before{color:#8cafff}
 .counter span{font-size:clamp(.55rem,2.4vw,.77rem);letter-spacing:.07em;margin-top:8px;white-space:nowrap}
 .dress-guidance{font-size:1.12rem;border:none;border-top:1px solid #315394;background:none;padding:20px 0 0;margin:25px 0 0;line-height:1.6}
 .dress-guidance strong{display:block;font-weight:700;margin-bottom:4px}
+
+/* Final editorial rhythm: essential information only, equestrian details throughout. */
+.hero-top{min-height:44px;align-items:center}
+.hero-top .horse-mark{display:block;width:70px;height:40px;object-fit:contain;filter:brightness(1.7);opacity:.85}
+.hero-bottom .horizon-mini{width:80px;height:16px;border-bottom:1px solid #6b8fc1;transform:skewY(-7deg);opacity:.6}
+.hero .hero-title{padding:24px 0}
+.hero-art .roman{bottom:6px}
+main>section:not(.hero){min-height: min(69svh,650px);padding-top:72px;padding-bottom:72px}
+main>section:not(.hero)::before{content:none}
+.date{background:radial-gradient(ellipse at 50% 100%,#0a1c40 0%,#080808 58%);text-align:center;align-items:center}
+.date .event-date{margin:0 0 25px;line-height:1.04;font-size:inherit;letter-spacing:normal}
+.event-date span{display:block;font:400 clamp(1.7rem,6vw,2.4rem)/1.2 Jost,sans-serif;letter-spacing:.04em}
+.event-date strong{display:block;font:400 clamp(2.85rem,12vw,5.75rem)/1.02 Jost,sans-serif;letter-spacing:-.05em;max-width:580px;margin:6px auto 0}
+.event-time{font-size:clamp(2rem,10vw,3.8rem);line-height:1;letter-spacing:-.025em;margin-bottom:23px}
+.event-place{font-size:clamp(1.3rem,5.7vw,2rem);line-height:1.2}
+.event-place span{font-size:.77em;color:#d4d7e1}
+.date .button{margin-top:30px}
+.count{min-height:0!important;padding-top:46px!important;padding-bottom:26px!important;display:block!important;background:radial-gradient(ellipse at 50% 70%,#102445 0%,#080808 69%)}
+.counter{margin:0 auto 15px;max-width:600px}
+.ride-break{width:100%;height:clamp(190px,42vw,280px);margin-top:5px;background:none;display:flex;position:relative;overflow:hidden}
+.ride-break::before{display:none}
+.ride-break img{z-index:2;max-height:92%;height:auto;width:min(78%,330px);transform:none;filter:brightness(2)}
+.horse-horizon{position:absolute;z-index:1;bottom:15%;left:0;right:0;height:52px;opacity:.65;background-repeat:no-repeat;background-position:center;background-size:100% 100%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' preserveAspectRatio='none'%3E%3Cpath d='M0 39Q68 20 154 34T300 31T435 33T600 22M0 49Q100 36 198 47T400 44T600 40' fill='none' stroke='%23567baa' stroke-width='0.8'/%3E%3Cpath d='M18 45V31M25 42V32M31 43V34M556 37V24M564 36V25M571 36V24' stroke='%23688cbd' stroke-width='0.7'/%3E%3C/svg%3E")}
+@keyframes walk-across{0%{opacity:0;transform:translateX(-22%)}12%{opacity:1}90%{opacity:1}100%{opacity:0;transform:translateX(22%)}}
+@media(prefers-reduced-motion:no-preference){.motion-ready .ride-break.revealed img{animation:walk-across 7s linear infinite}}
+@media(prefers-reduced-motion:reduce){.ride-break img{content:url('caballo.webp')}}
+.venue h2,.dress h2,.rsvp h2{margin:0 0 22px}
+.venue .details{margin-top:0;font-size:1.05rem}
+.dress-style{font-size:1.6rem;letter-spacing:.01em;margin:0}
+.dress .dress-guidance{margin-top:25px;padding-top:18px}
+.dress .dress-aside{margin-top:12px!important;font-style:normal}
+.pool-note{margin-top:27px;padding:8px 0 8px 18px}
+.pool-note h3{margin:0;font-size:1.5rem}
+.rsvp .button{margin-top:0}
+.footer{background:radial-gradient(ellipse at 50% 0%,#0b1936 0%,#080808 75%);padding:48px 27px 58px}
+.footer-horse{width:110px;height:auto;filter:brightness(1.7);display:block;margin:0 auto 12px}
+.footer .name{font-size:2rem;color:#fff;letter-spacing:.14em}
+@media(max-width:380px){.event-date strong{font-size:2.7rem}.counter strong{font-size:2.25rem}}
 </style><!-- Font license: Jost
 Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
 
@@ -292,18 +330,27 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <body><main>
 <div class="draft">VERSIÓN DE PRUEBA · PARA REVISAR CON LINDA</div>
 <section class="hero" aria-label="Portada de la invitación">
-<div class="hero-top"><span>26 · 02 · 27</span><span>THE XV EDITION</span></div>
-<div class="hero-title"><p class="caps">Mis quince, a mi manera</p><h1 class="name">LINDA</h1><div class="hero-art"><figure class="portrait"><img src="linda.jpg" alt="Retrato artístico de Linda"><figcaption>26 FEBRUARY / THE PARTY</figcaption></figure><div class="roman" aria-label="Quince">XV</div></div><p class="tag">El día es nuestro.</p></div>
-<div class="hero-bottom"><span>EST. 2012</span><a class="scroll" href="#fecha"><span class="dot"></span> Descubrí la fiesta</a></div>
+<div class="hero-top"><span>26 · 02 · 27</span><img class="horse-mark" src="caballo.webp" alt=""></div>
+<div class="hero-title"><h1 class="name">LINDA</h1><div class="hero-art"><figure class="portrait"><img src="linda.jpg" alt="Retrato artístico de Linda"></figure><div class="roman" aria-label="Quince">XV</div></div></div>
+<div class="hero-bottom"><span aria-hidden="true" class="horizon-mini"></span><a class="scroll" href="#fecha"><span class="dot"></span> Deslizá</a></div>
 </section>
-<div class="marquee">SAVE THE DATE &nbsp;·&nbsp; 26 FEB 2027</div>
-<section class="date" id="fecha"><p class="caps">Reservá la fecha</p><h2>26.02</h2><p class="month">Viernes, febrero 2027</p><p class="info">Quiero compartir mis quince con vos.<br>19:00 hs · Campo La Isabel.</p><a class="button" download="Linda-XV.ics" href="linda-xv.ics">Agendar la fecha</a></section>
-<section class="count"><p class="caps">Cuenta regresiva</p><h2>Cada vez falta menos.</h2><div class="counter" aria-label="Tiempo restante"><div><strong id="d">--</strong><span>Días</span></div><div><strong id="h">--</strong><span>Horas</span></div><div><strong id="m">--</strong><span>Min.</span></div><div><strong id="s">--</strong><span>Seg.</span></div></div><p class="small">Hasta el comienzo de la fiesta, 19:00 hs de Argentina.</p></section>
-<div class="ride-break" aria-hidden="true"><img src="caballo.webp" alt="" width="900" height="600"></div>
-<section class="venue"><p class="caps">El lugar</p><h2>Campo La Isabel.</h2><p>Baradero · Una fiesta al aire libre.</p><div class="line"></div><p class="details"><strong>Cómo llegar:</strong> viniendo desde Baradero por Av. San Martín, doblá a la izquierda en la segunda calle después del semáforo de Granix y seguí aproximadamente 2,5 km.</p><video class="route-video" controls playsinline preload="metadata" poster="mapa-la-isabel.png" aria-label="Video con el mapa de acceso a Campo La Isabel"><source src="como-llegar.mp4" type="video/mp4">Tu navegador no puede reproducir el video.</video><a class="button map-button" href="mapa-la-isabel.png" target="_blank" rel="noopener">Ver mapa de acceso</a><p class="pending">Usá este recorrido: el pin de Google Maps no indica el acceso correcto.</p></section>
-<section class="dress"><p class="caps">Dress code</p><h2>Elegante sport.</h2><p>Vení con tu estilo, con calzado cómodo para disfrutar del campo.</p><p class="dress-guidance"><strong>Mujeres:</strong> por favor, evitar pantalón y color azul.</p><div class="pool-note"><span class="caps">Pool party</span><h3>No te olvides de traer<br>malla y toalla.</h3><p>¡Nos espera la pileta!</p></div></section>
-<section class="rsvp"><p class="caps">Confirmá tu asistencia</p><h2>¿Venís a celebrar conmigo?</h2><p>Me encantaría que estés ahí.</p><button class="button" disabled>Confirmar asistencia</button><p class="pending">El formulario de confirmación se habilitará en la versión final.</p></section>
-<footer class="footer"><p class="caps">Nos vemos el 26 de febrero</p><div class="name">LINDA</div><p>XV · 2027</p></footer>
+<section class="date" id="fecha">
+<h2 class="event-date"><span>Viernes</span><strong>26 de febrero</strong></h2>
+<p class="event-time">19:00 hs</p>
+<p class="event-place">Campo La Isabel<br><span>Baradero</span></p>
+<a class="button" download="Linda-XV.ics" href="linda-xv.ics">Agendar fecha</a>
+</section>
+<section class="count" aria-label="Cuenta regresiva">
+<div class="counter" aria-label="Tiempo restante"><div><strong id="d">--</strong><span>Días</span></div><div><strong id="h">--</strong><span>Horas</span></div><div><strong id="m">--</strong><span>Min.</span></div><div><strong id="s">--</strong><span>Seg.</span></div></div>
+<div class="ride-break" aria-hidden="true"><img src="caballo-caminando.webp" alt="" width="512" height="379"><span class="horse-horizon"></span></div>
+</section>
+<section class="venue">
+<h2>Cómo llegar</h2>
+<p class="details">Desde Baradero, por Av. San Martín, doblá a la izquierda en la segunda calle después del semáforo de Granix y seguí aproximadamente 2,5 km.</p><video class="route-video" controls playsinline preload="metadata" poster="mapa-la-isabel.png" aria-label="Video con el mapa de acceso a Campo La Isabel"><source src="como-llegar.mp4" type="video/mp4">Tu navegador no puede reproducir el video.</video><a class="button map-button" href="mapa-la-isabel.png" target="_blank" rel="noopener">Ver mapa</a><p class="pending">Usá este recorrido: el pin de Google Maps no indica el acceso correcto.</p>
+</section>
+<section class="dress"><h2>Dress code</h2><p class="dress-style">Elegante sport</p><p class="dress-guidance"><strong>Mujeres:</strong> por favor, evitar pantalón y color azul.</p><p class="dress-aside">Calzado cómodo para el campo.</p><div class="pool-note"><h3>Traé malla y toalla.</h3></div></section>
+<section class="rsvp"><h2>Confirmá tu asistencia</h2><button class="button" disabled>Confirmar asistencia</button><p class="pending">Próximamente</p></section>
+<footer class="footer"><img class="footer-horse" src="caballo.webp" alt=""><div class="name">LINDA XV</div></footer>
 </main><script>
 const target=new Date('2027-02-26T19:00:00-03:00').getTime();
 function tick(){let t=Math.max(0,Math.floor((target-Date.now())/1000));const vals=[Math.floor(t/86400),Math.floor(t%86400/3600),Math.floor(t%3600/60),t%60];['d','h','m','s'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));}tick();setInterval(tick,1000);
